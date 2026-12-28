@@ -1,0 +1,5 @@
+ANALISI 1 — SCRITTI
+Aprire index.html nel browser. Internet necessario per MathJax. Per GitHub Pages caricare i file nella radice di un nuovo repository e abilitare Pages dalla branch principale.
+Per aggiungere esercizi modificare soltanto banca.js, mantenendo ID univoci e categorie esistenti. Ogni esercizio contiene coppie [domanda, soluzione]. I progressi sono locali al browser, non sincronizzati. Prima versione: un appello, due esercizi. Soluzioni rielaborate, non trascrizioni integrali; grafico descritto a parole. Nessuna pubblicazione effettuata.
+
+Grafici: inserire un SVG in grafici/ con nome uguale all ID esercizio. Il grafico compare nella soluzione del punto che richiede il grafico.
